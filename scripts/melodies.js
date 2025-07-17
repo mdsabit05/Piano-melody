@@ -131,7 +131,7 @@ const fourthMelody = document.querySelector('.melody4');
       }
     });
 
-const fifthMelody = document.querySelector('.melody1');
+const fifthMelody = document.querySelector('.melody5');
     fifthMelody.addEventListener('click',()=> {
         fifthMelodyfunction();
         } 
@@ -164,7 +164,7 @@ const fifthMelody = document.querySelector('.melody1');
       }
     });
 
-const sixthMelody = document.querySelector('.melody1');
+const sixthMelody = document.querySelector('.melody6');
     sixthMelody.addEventListener('click',()=> {
         sixthMelodyfunction();
         } 
