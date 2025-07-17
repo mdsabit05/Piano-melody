@@ -1,0 +1,82 @@
+body {
+  width: auto;
+  background-image : url(images/piano.jpg);
+  background-size: cover;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.melody {
+  height: 47px;
+  max-width: 230px;
+  border: solid 2px rgb(117, 115, 156) ;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',   'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  color: rgb(117, 115, 156);
+  padding-left: 4px;
+  padding-right: 4px;
+  padding-top: 4PX;
+  cursor: pointer;
+  font-size: 20px;
+  flex: 1 1 140px;
+  max-width: 200px;
+  
+ 
+}
+.melody:hover {
+  background-color: rgba(117, 115, 156, 0.2);
+  color:  rgb(239, 209, 8);
+  border-color: rgb(239, 209, 8);
+}
+.BOX {
+  max-width: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  margin-left: 50px;
+  margin-right: 50px;
+}
+.box {
+  background : transparent;
+  color: rgb(117, 115, 156);
+  height: 70px;
+  width: 70px;
+  max-width: auto;
+  border : solid 3px rgb(117, 115, 156);
+  font-size: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.box:hover {
+  background-color: rgba(117, 115, 156, 0.2);
+  color:  rgb(239, 209, 8);
+  border-color: rgb(239, 209, 8);
+}
+
+.text {
+  font-size: 20px;
+}
+
+.playback-bar {
+  text-align: center;
+  margin-top: 120px;
+  margin-left: 90px;
+}
+.playback-bar button {
+  background: transparent;
+  border: 2px solid rgb(117, 115, 156);
+  color: rgb(117, 115, 156);
+  padding: 10px 20px;
+  font-size: 18px;
+  margin: 0 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  width: auto;
+  max-width: 90%;
+  /* transition: 0.3s ease; */
+}
+
+.playback-bar button:hover {
+   color:  rgb(239, 209, 8);
+  border-color: rgb(239, 209, 8);
+}
