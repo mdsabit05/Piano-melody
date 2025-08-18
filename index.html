@@ -9,60 +9,55 @@
 </head>
 <body>
    <div>
-      <p style="font-size: 50px;
-         font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman',   serif;
-         margin-top: 25px;
-         margin-bottom: 0px;
-         color: rgb(117, 115, 156);">Play the piano.
-         <small style="font-size: 20px; color: rgb(119, 97, 149);
-         font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-         ">Enjoy the soothing sounds of the piano🎶</small>
-         <hr style="border: 1px solid rgb(117, 115, 156);">
+      <p class="heading">Play the piano.
+         <small class="small-heading"
+            style="font-size: 20px; color: rgb(119, 97, 149);
+               font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;"
+            >
+            Enjoy the soothing sounds of the piano🎶
+         </small>
+            <hr style="border: 1px solid rgb(117, 115, 156);">
       </p>
-       <p style="font-size: x-large;
-      margin-top: 0px;
-      margin-bottom: 5px;
-      color: rgb(117, 115, 156);">Press / touch the keys as shown to play.
+      <p class="instruction">
+         Press / touch the keys as shown to play.
       </p>
-       <p style="font-size: x-large;
-      margin-top: 0px;
-      color: rgb(117, 115, 156);">Press space / touch stop to stop the melody.
+      <p class="instruction">Press space / touch stop to stop the melody.
       </p>
-      <p style="font-size: 30px;
-      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-      color: rgb(117, 115, 156);
-      margin-bottom: 5px;
-      padding-left: 730px ;
-      margin-top: 20px;" >
-      Melodies𝄞
+      <p class="melody-text">
+         Melodies𝄞
       </p>
-      <div style="display: flex;
-         flex-direction: row;
-         justify-content: space-around;
-         margin-bottom: 100px;
-         margin-top: 15px;">
-         <div class="melody melody1">Q - Calm  Melody
+      <div class="melody">
+         <div class=" melody1">
+            Q - Calm  
          </div>
-         <div class="melody melody2">W - vibe  Melody
+         <div class=" melody2">
+            W - vibe  
          </div>
-         <div class="melody melody3">E - Sukoon  Melody
+         <div class=" melody3">
+            E - Sukoon  
          </div>
-         <div class="melody melody4">R - Energetic  Melody
+         <div class=" melody4">
+            R - Energetic  
          </div>
-         <div class="melody melody5">T - Soft  Melody
+         <div class=" melody5">
+            T - Soft  
          </div>
-         <div class="melody melody6">Y - Wonder World  Melody
-         </div>
+         <div class=" melody6">
+            Y - Wonder 
+        </div>
       
       </div>
+
+   <div class="playback-bar">
+    <button id="stopBtn">Stop melody</button>
+   </div>
+      
    </div>
 
    
-   <div style="color : rgb(117, 115, 156);
-      font-size: 30px;
-      padding-left: 735px;
-      margin-bottom: 15px;;
-   ">Tunes ♫ </div>
+   <div class="tune">
+      Tunes ♫
+   </div>
   <div class="BOX">
      <div class="box js-box1">A
         <div class="text">c6</div>
@@ -93,9 +88,7 @@
       </div>
    </div>
    
-   <div class="playback-bar">
-    <button id="stopBtn">Stop melody</button>
-   </div>
+
    
    
    

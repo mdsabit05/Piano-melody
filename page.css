@@ -4,48 +4,88 @@ body {
   background-size: cover;
   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
-.melody {
-  height: 47px;
-  max-width: 230px;
-  border: solid 2px rgb(117, 115, 156) ;
-  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',   'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+.heading {
+  font-size: 50px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman',   serif;
+  margin-top: 25px;
+  margin-bottom: 0px;
   color: rgb(117, 115, 156);
-  padding-left: 4px;
-  padding-right: 4px;
-  padding-top: 4PX;
-  cursor: pointer;
+}
+
+.small-heading {
   font-size: 20px;
-  flex: 1 1 140px;
-  max-width: 200px;
-  
- 
+  color: rgb(119, 97, 149);
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
 }
-.melody:hover {
-  background-color: rgba(117, 115, 156, 0.2);
-  color:  rgb(239, 209, 8);
-  border-color: rgb(239, 209, 8);
+.instruction {
+  font-size: x-large;
+  margin-top: 0px;
+  color: rgb(117, 115, 156);
 }
-.BOX {
-  max-width: auto;
+
+.melody-text {
+  display: flex;
+  justify-content: center;
+  font-size: 30px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  color: rgb(117, 115, 156);
+  margin-bottom: 18px;
+  margin-top: 20px;
+}
+.melody {
   display: flex;
   flex-direction: row;
+  gap: 1rem;
+  flex-wrap: wrap;
+  width: 100%;
   justify-content: space-evenly;
-  margin-left: 50px;
-  margin-right: 50px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',   'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  color: rgb(117, 115, 156);
+  cursor: pointer;
+ 
+}
+
+.melody1 , .melody2 , .melody3 , .melody4 , .melody5 , .melody6 {
+   border: solid 3px rgb(117, 115, 156) ;
+   font-size: x-large;
+   width: 12%;
+   height: auto;
+   padding : 10px;
+  border-radius: 4px;
+}
+
+.melody1:hover , .melody2:hover , .melody3:hover , .melody4:hover , .melody5:hover ,.melody6:hover {
+  background-color: rgba(117, 115, 156, 0.2);
+  color :  rgb(239, 209, 8);
+  border-color : rgb(239, 209, 8);
+}
+
+.tune {
+  color : rgb(117, 115, 156);
+  font-size: 40px;
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+.BOX {
+  display: flex;
+  gap : 1rem;
+  flex-direction: row;
+  justify-content: center;
+  flex-wrap: wrap;
 }
 .box {
   background : transparent;
   color: rgb(117, 115, 156);
-  height: 70px;
-  width: 70px;
-  max-width: auto;
   border : solid 3px rgb(117, 115, 156);
   font-size: 30px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 30px;
+  padding-right: 30px;
   cursor: pointer;
+  border-radius: 4px;
 }
 .box:hover {
   background-color: rgba(117, 115, 156, 0.2);
@@ -58,25 +98,57 @@ body {
 }
 
 .playback-bar {
-  text-align: center;
-  margin-top: 120px;
-  margin-left: 90px;
+  display: flex;
+  justify-content: center; /* centers horizontally */
+  margin-top: 15px;
 }
 .playback-bar button {
+  display : flex ;
+  flex-direction: row;
+ justify-content: center;
   background: transparent;
-  border: 2px solid rgb(117, 115, 156);
+  border: 3px solid rgb(117, 115, 156);
   color: rgb(117, 115, 156);
   padding: 10px 20px;
   font-size: 18px;
-  margin: 0 10px;
   border-radius: 5px;
   cursor: pointer;
-  width: auto;
-  max-width: 90%;
-  /* transition: 0.3s ease; */
-}
-
+  margin-top: 15px;
+  
+  
+} 
 .playback-bar button:hover {
    color:  rgb(239, 209, 8);
   border-color: rgb(239, 209, 8);
 }
+
+@media screen and (max-width : 550px) {
+  .heading{
+    font-size: 35px;
+  }
+  .instruction {
+    font-size: 15px;
+  }
+  .melody-text {
+    font-size: 33px;
+  }
+  .melody1 , .melody2 , .melody3 , .melody4 , .melody5 , .melody6 {
+  font-size:15px;
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  flex-wrap: wrap;
+  width: 20%;
+  justify-content: space-evenly;
+  }
+  .tune {
+     font-size: 33px;
+     margin-top: 30px;
+  }
+  .box {
+    font-size: 19px;
+    padding-left: 20px;
+    padding-right: 10px;
+    width: 10%;
+  }
+};
