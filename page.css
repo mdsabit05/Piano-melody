@@ -5,17 +5,22 @@ body {
   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 .heading {
-  font-size: 50px;
-  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman',   serif;
-  margin-top: 25px;
-  margin-bottom: 0px;
+  font-size: 4rem;
+  font-family: 'Great Vibes', cursive;
+  margin-top: 15px;
+  margin-bottom: 15px;
   color: rgb(117, 115, 156);
 }
 
 .small-heading {
-  font-size: 20px;
   color: rgb(119, 97, 149);
-  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+  font-family: 'Lora', serif;
+  font-size: 1.2rem;
+  
+
+}
+#line {
+  border: 1px solid rgb(117, 115, 156);
 }
 .instruction {
   font-size: x-large;
@@ -123,14 +128,33 @@ body {
 }
 
 @media screen and (max-width : 550px) {
+  body {
+  width: auto;
+  background-image : url(images/mobilepino.jpeg);
+  background-size: cover;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
   .heading{
-    font-size: 35px;
+  font-size: 3.5rem;
+  font-family: 'Great Vibes', cursive;
+    color: black;
+  }
+  .small-heading {
+  font-size: 20px;
+  color:rgb(43, 41, 41);
+  display: block;
+  padding-top: 10px;
+  }
+  #line {
+    border: 1px solid rgb(10, 10, 10);
   }
   .instruction {
     font-size: 15px;
+    color: black;
   }
   .melody-text {
     font-size: 33px;
+    color: black;
   }
   .melody1 , .melody2 , .melody3 , .melody4 , .melody5 , .melody6 {
   font-size:15px;
@@ -140,15 +164,24 @@ body {
   flex-wrap: wrap;
   width: 20%;
   justify-content: space-evenly;
+  color: black;
+  border-color: black;
   }
+.playback-bar button {
+   color: black;
+   border-color: black;
+}
   .tune {
      font-size: 33px;
      margin-top: 30px;
+       color: black;
   }
   .box {
     font-size: 19px;
     padding-left: 20px;
     padding-right: 10px;
     width: 10%;
+    color: black;
+    border-color: black;
   }
 };
